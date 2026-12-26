@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Nails Studio — Online rezervace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#FAF7F5] text-[#2B2623] font-sans antialiased">
+
+    <main class="max-w-md mx-auto px-5 py-8 space-y-8">
+        <!-- Хедер / Навігація -->
+        <header class="flex items-center justify-between">
+            <div>
+                <p class="text-[10px] uppercase tracking-[0.25em] text-[#8C7A6B]">Beauty Studio</p>
+                <h1 class="text-lg font-semibold tracking-tight">Aura Nails</h1>
+            </div>
+            <a href="#booking"
+                class="bg-[#2B2623] text-white text-xs font-medium px-4 py-2 rounded-full hover:bg-[#403934] transition">
+                Rezervovat
+            </a>
+        </header>
+
+        <!-- Hero блок з фото -->
+        <section class="relative rounded-3xl overflow-hidden shadow-sm border border-[#EFEAE6]">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80"
+                alt="Manikúra Aura Nails" class="w-full h-64 object-cover" />
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-[#2B2623]/80 via-[#2B2623]/20 to-transparent flex flex-col justify-end p-5 text-white">
+                <h2 class="text-2xl font-semibold leading-tight">Dokonalá manikúra pro každý den</h2>
+                <p class="text-xs text-[#F3ECE7] mt-1.5">
+                    Precizní kombinovaná manikúra, gel lak a modeláž nehtů. Potvrzení termínu přímo přes Telegram.
+                </p>
+            </div>
+        </section>
+
+        <!-- Послуги та прайс (Kč) -->
+        <section class="bg-white rounded-2xl p-5 shadow-sm border border-[#EFEAE6]">
+            <h2 class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8C7A6B] mb-4">Ceník služeb</h2>
+            <ul class="space-y-3.5 text-sm">
+                <li class="flex justify-between items-start gap-3">
+                    <div>
+                        <p class="font-medium">Kombinovaná manikúra + gel lak</p>
+                        <p class="text-xs text-[#8C7A6B]">Včetně odstranění starého materiálu · 90 min</p>
+                    </div>
+                    <span class="font-semibold whitespace-nowrap">750 Kč</span>
+                </li>
+                <li class="flex justify-between items-start gap-3 pt-3 border-t border-[#F4EFEA]">
+                    <div>
+                        <p class="font-medium">Zpevnění nehtů gelem / polygelem</p>
+                        <p class="text-xs text-[#8C7A6B]">Pro slabé a lámavé nehty · 100 min</p>
+                    </div>
+                    <span class="font-semibold whitespace-nowrap">900 Kč</span>
+                </li>
+                <li class="flex justify-between items-start gap-3 pt-3 border-t border-[#F4EFEA]">
+                    <div>
+                        <p class="font-medium">Modeláž / prodloužení nehtů</p>
+                        <p class="text-xs text-[#8C7A6B]">Podle délky a tvaru · 120–150 min</p>
+                    </div>
+                    <span class="font-semibold whitespace-nowrap">1 300 Kč</span>
+                </li>
+                <li class="flex justify-between items-start gap-3 pt-3 border-t border-[#F4EFEA]">
+                    <div>
+                        <p class="font-medium">Nail art / Francouzská manikúra</p>
+                        <p class="text-xs text-[#8C7A6B]">Doplněk k základní službě</p>
+                    </div>
+                    <span class="font-semibold whitespace-nowrap">+150 Kč</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Галерея робіт 2x2 -->
+        <section>
+            <h2 class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8C7A6B] mb-3 px-1">Ukázka prací</h2>
+            <div class="grid grid-cols-2 gap-3">
+                <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=500&q=80"
+                    alt="Nude manikúra" class="w-full h-40 object-cover rounded-2xl border border-[#EFEAE6]" />
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059e98b?auto=format&fit=crop&w=500&q=80"
+                    alt="Gel lak design" class="w-full h-40 object-cover rounded-2xl border border-[#EFEAE6]" />
+                <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=500&q=80"
+                    alt="Minimalistické nehty" class="w-full h-40 object-cover rounded-2xl border border-[#EFEAE6]" />
+                <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?auto=format&fit=crop&w=500&q=80"
+                    alt="Péče o nehty" class="w-full h-40 object-cover rounded-2xl border border-[#EFEAE6]" />
+            </div>
+        </section>
+
+        <!-- Відгуки -->
+        <section class="bg-white rounded-2xl p-5 shadow-sm border border-[#EFEAE6] space-y-3">
+            <h2 class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8C7A6B]">Recenze klientek</h2>
+            <div class="text-sm space-y-3">
+                <div class="border-b border-[#F4EFEA] pb-3">
+                    <p class="text-[#2B2623]">„Úžasná preciznost a příjemná atmosféra. Nehty mi vydrží krásné celý
+                        měsíc!“</p>
+                    <p class="text-xs text-[#8C7A6B] mt-1">— Tereza K.</p>
+                </div>
+                <div>
+                    <p class="text-[#2B2623]">„Skvělá domluva přes Telegram, nemusela jsem nikam volat. Určitě přijdu
+                        znovu.“</p>
+                    <p class="text-xs text-[#8C7A6B] mt-1">— Karolína M.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма запису -->
+        <section id="booking" class="bg-white rounded-2xl p-6 shadow-sm border border-[#EFEAE6]">
+            <h2 class="text-lg font-semibold mb-1">Online rezervace</h2>
+            <p class="text-xs text-[#6B5E55] mb-5">Vyplňte údaje a ozveme se vám s potvrzením termínu.</p>
+
+            <form id="bookingForm" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-medium text-[#6B5E55] mb-1">Vaše jméno *</label>
+                    <input type="text" name="name" required placeholder="Např. Petra"
+                        class="w-full rounded-xl border border-[#E5DDD7] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C7A6B]" />
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-[#6B5E55] mb-1">Telefon nebo Telegram *</label>
+                    <input type="text" name="contact" required placeholder="+420... nebo @uzivatel"
+                        class="w-full rounded-xl border border-[#E5DDD7] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C7A6B]" />
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-[#6B5E55] mb-1">Služba *</label>
+                    <select name="service" required
+                        class="w-full rounded-xl border border-[#E5DDD7] px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-[#8C7A6B]">
+                        <option value="Kombinovaná manikúra + gel lak (750 Kč)">Kombinovaná manikúra + gel lak — 750 Kč
+                        </option>
+                        <option value="Zpevnění nehtů gelem / polygelem (900 Kč)">Zpevnění nehtů gelem / polygelem — 900
+                            Kč</option>
+                        <option value="Modeláž / prodloužení nehtů (1 300 Kč)">Modeláž / prodloužení nehtů — 1 300 Kč
+                        </option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-[#6B5E55] mb-1">Preferované datum a čas</label>
+                    <input type="datetime-local" name="date"
+                        class="w-full rounded-xl border border-[#E5DDD7] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C7A6B]" />
+                </div>
+
+                <div>
+                    <label class="block text-xs font-medium text-[#6B5E55] mb-1">Poznámka (design, oprava nehtu)</label>
+                    <textarea name="comment" rows="2" placeholder="Např. francouzská manikúra"
+                        class="w-full rounded-xl border border-[#E5DDD7] px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#8C7A6B]"></textarea>
+                </div>
+
+                <button type="submit" id="submitBtn"
+                    class="w-full bg-[#2B2623] text-white rounded-xl py-3 text-sm font-medium hover:bg-[#403934] transition">
+                    Odeslat rezervaci
+                </button>
+
+                <p id="statusMsg" class="text-center text-sm hidden"></p>
+            </form>
+        </section>
+
+        <footer class="text-center text-xs text-[#8C7A6B] pb-4">
+            © 2026 Aura Nails Studio · Ukázková verze
+        </footer>
+    </main>
+
+    <script>
+        const form = document.getElementById('bookingForm');
+        const btn = document.getElementById('submitBtn');
+        const statusMsg = document.getElementById('statusMsg');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            btn.disabled = true;
+            btn.textContent = 'Odesíláme...';
+            statusMsg.classList.add('hidden');
+
+            const data = Object.fromEntries(new FormData(form).entries());
+
+            try {
+                const res = await fetch('/api/book', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+
+                if (!res.ok) throw new Error('Chyba');
+
+                statusMsg.textContent = 'Rezervace byla odeslána! Brzy se vám ozveme.';
+                statusMsg.className = 'text-center text-sm text-green-700 mt-3';
+                form.reset();
+            } catch {
+                statusMsg.textContent = 'Nepodařilo se odeslat rezervaci. Zkuste to prosím znovu.';
+                statusMsg.className = 'text-center text-sm text-red-600 mt-3';
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Odeslat rezervaci';
+            }
+        });
+    </script>
+</body>
+
+</html>
